@@ -2,7 +2,7 @@
 
 Welcome to my personal portfolio repository.
 
-This repository contains the source code for my **personal portfolio website**, which presents my academic background, technical skills, projects, interests, and professional development.
+This repository contains the source code for my **personal portfolio website**, which presents my academic background, technical skills, projects, interests, and professional development. Visit site https://lukman009-dev.github.io/portfolio/
 
 ## 👨‍💻 About Me
 
