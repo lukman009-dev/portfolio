@@ -1,227 +1,226 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Lukman Khamis Mussa | Software Developer & Finance Data Analyst</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <style>
-        :root { --primary: #0d6efd; --primary-dark: #0754c9; --dark: #07111f; --dark-secondary: #0c1928; --light: #f5f8fc; --text: #243447; --muted: #667085; }
-        html { scroll-behavior: smooth; }
-        body { font-family: "Inter", sans-serif; color: var(--text); background: #ffffff; }
-        section { padding: 100px 0; }
-        .section-label { color: var(--primary); font-size: .8rem; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 10px; }
-        .section-title { font-size: 2.4rem; font-weight: 800; letter-spacing: -1px; }
-        .section-subtitle { max-width: 700px; margin: 15px auto 0; color: var(--muted); line-height: 1.8; }
-        .navbar { background: rgba(7, 17, 31, .96); }
-        .navbar-brand { font-weight: 800; font-size: 1.3rem; }
-        .navbar-brand span { color: var(--primary); }
-        .nav-link { color: rgba(255, 255, 255, .8) !important; font-weight: 500; margin-left: 12px; }
-        .nav-link:hover { color: #ffffff !important; }
-        .hero { min-height: 100vh; display: flex; align-items: center; padding-top: 100px; background: #07111f; color: white; }
-        .badge-custom { display: inline-block; padding: 9px 16px; border-radius: 50px; background: rgba(13, 110, 253, .12); border: 1px solid rgba(13, 110, 253, .4); color: #6ea8fe; font-size: .85rem; font-weight: 600; margin-bottom: 22px; }
-        .hero h1 { font-size: 3.5rem; font-weight: 800; line-height: 1.1; }
-        .hero h1 span { color: var(--primary); }
-        .hero-subtitle { color: #c4d0dc; max-width: 720px; line-height: 1.9; font-size: 1.05rem; }
-        .hero-buttons .btn { padding: 12px 23px; border-radius: 8px; font-weight: 600; }
-        .social-icons { margin-top: 25px; }
-        .social-icons a { color: #aebdcd; font-size: 1.4rem; margin-right: 18px; transition: .3s; }
-        .social-icons a:hover { color: var(--primary); }
-        .profile-brand { min-height: 450px; display: flex; flex-direction: column; align-items: center; justify-content: center; position: relative; }
-        .initials { font-size: 8rem; font-weight: 800; color: var(--primary); }
-        .brand-line { width: 110px; height: 3px; background: var(--primary); margin: 25px 0; position: relative; }
-        .brand-text { position: relative; display: flex; flex-direction: column; text-align: center; font-size: .75rem; letter-spacing: 4px; font-weight: 600; color: #9eb0c2; }
-        .brand-text span:last-child { color: var(--primary); margin-top: 4px; }
-        .about-section { background: var(--light); }
-        .about-card { background: #ffffff; padding: 35px; border-radius: 16px; height: 100%; box-shadow: 0 10px 40px rgba(0,0,0,.05); }
-        .about-card h3 { font-weight: 700; }
-        .about-card p { color: var(--muted); line-height: 1.85; }
-        .info-item { display: flex; align-items: center; margin-bottom: 22px; }
-        .info-icon { width: 45px; height: 45px; display: flex; align-items: center; justify-content: center; background: #eaf2ff; color: var(--primary); border-radius: 10px; margin-right: 14px; flex-shrink: 0; }
-        .skill-card { height: 100%; padding: 28px; border: 1px solid #e7edf4; border-radius: 15px; background: #ffffff; transition: .3s; }
-        .skill-card:hover { transform: translateY(-7px); box-shadow: 0 18px 45px rgba(0,0,0,.08); border-color: #c9ddff; }
-        .skill-icon { font-size: 2rem; color: var(--primary); margin-bottom: 15px; }
-        .skill-card h5 { font-weight: 700; }
-        .skill-card p { color: var(--muted); line-height: 1.7; font-size: .92rem; }
-        .tech-badge { display: inline-block; padding: 5px 10px; margin: 3px; border-radius: 5px; background: #eef4ff; color: var(--primary); font-size: .73rem; font-weight: 600; }
-        .projects-section { background: var(--light); }
-        .project-card { height: 100%; background: white; border: 1px solid #e6ebf1; border-radius: 16px; overflow: hidden; transition: .3s; }
-        .project-card:hover { transform: translateY(-8px); box-shadow: 0 20px 50px rgba(0,0,0,.09); }
-        .project-header { height: 180px; display: flex; align-items: center; justify-content: center; background: #0d6efd; color: white; font-size: 4rem; }
-        .project-body { padding: 28px; }
-        .project-body h4 { font-weight: 700; }
-        .project-body p { color: var(--muted); line-height: 1.75; }
-        .project-link { text-decoration: none; }
-        .timeline { max-width: 850px; margin: auto; }
-        .timeline-item { position: relative; border-left: 3px solid var(--primary); padding: 0 0 35px 30px; }
-        .timeline-item::before { content: ""; position: absolute; width: 14px; height: 14px; background: var(--primary); border-radius: 50%; left: -8px; top: 5px; }
-        .timeline-item h4 { font-weight: 700; }
-        .timeline-date { color: var(--primary); font-size: .85rem; font-weight: 700; }
-        .timeline-item p { color: var(--muted); line-height: 1.7; }
-        .cta { padding: 75px 30px; border-radius: 20px; background: var(--dark); color: white; }
-        .cta h2 { font-size: 2.4rem; font-weight: 800; }
-        .cta p { max-width: 650px; margin: 15px auto 30px; color: #b8c5d3; line-height: 1.8; }
-        .contact-card { height: 100%; padding: 30px; background: white; border: 1px solid #e7edf4; border-radius: 15px; transition: .3s; }
-        .contact-card:hover { transform: translateY(-5px); box-shadow: 0 15px 40px rgba(0,0,0,.07); }
-        .contact-card i { font-size: 2rem; color: var(--primary); }
-        .contact-card h5 { margin-top: 15px; font-weight: 700; }
-        .contact-card p, .contact-card a { color: var(--muted); text-decoration: none; }
-        .contact-card a:hover { color: var(--primary); }
-        footer { background: #050d17; color: #aeb9c6; padding: 30px 0; }
-        footer strong { color: white; }
-        @media (max-width: 991px) { .hero { text-align: center; } .hero-subtitle { margin-left: auto; margin-right: auto; } .profile-brand { margin-top: 40px; } }
-        @media (max-width: 576px) { .initials { font-size: 6rem; } .section-title { font-size: 2rem; } }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <title>Lukman Khamis Mussa | Software Developer & Finance Data Analyst</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+:root{--primary:#0d6efd;--primary-dark:#0754c9;--dark:#07111f;--dark-secondary:#0c1928;--light:#f5f8fc;--text:#243447;--muted:#667085}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:"Inter",sans-serif;color:var(--text);background:#fff;line-height:1.6;font-size:1rem}
+h1,.h1{font-size:clamp(2.2rem,8vw,3.5rem);font-weight:800;letter-spacing:-0.02em;line-height:1.1}
+h2,.h2,.section-title{font-size:clamp(1.8rem,6vw,2.8rem);font-weight:800;letter-spacing:-0.01em}
+h3,.h3{font-size:clamp(1.3rem,4vw,1.8rem);font-weight:700}
+h4,.h4{font-size:clamp(1.1rem,3.5vw,1.5rem);font-weight:700}
+h5,.h5{font-size:clamp(1rem,2.8vw,1.25rem);font-weight:700}
+p,.hero-subtitle,.section-subtitle,.about-card p,.skill-card p,.project-body p,.timeline-item p,.cta p{font-size:clamp(.95rem,2.2vw,1.05rem);line-height:1.7}
+.small,.tech-badge,.brand-text,.section-label,.timeline-date,.badge-custom{font-size:clamp(.7rem,1.8vw,.85rem)}
+.navbar-brand{font-size:clamp(1.1rem,3vw,1.4rem);font-weight:800}
+.nav-link{font-size:clamp(.9rem,2vw,1rem)}
+.btn{font-size:clamp(.9rem,2vw,1rem);padding:.6rem 1.2rem}
+.initials{font-size:clamp(4.5rem,15vw,8rem);font-weight:800;color:var(--primary)}
+section{padding:60px 0}
+.hero{min-height:100vh;display:flex;align-items:center;padding:80px 0 60px;background:#07111f;color:#fff}
+.container{padding-left:16px;padding-right:16px}
+.profile-brand{min-height:auto;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:30px 0}
+.brand-line{width:80px;height:3px;background:var(--primary);margin:20px 0}
+.brand-text{display:flex;flex-direction:column;text-align:center;letter-spacing:3px;font-weight:600;color:#9eb0c2}
+.brand-text span:last-child{color:var(--primary);margin-top:4px}
+.about-card,.skill-card,.contact-card,.project-card{padding:24px 20px;border-radius:16px;height:100%;background:#fff;border:1px solid #e7edf4;box-shadow:0 4px 16px rgba(0,0,0,.04);transition:transform .2s ease,box-shadow .2s ease}
+.about-card{background:#fff;box-shadow:0 8px 30px rgba(0,0,0,.05)}
+.skill-card:hover{transform:translateY(-5px);box-shadow:0 12px 32px rgba(0,0,0,.07)}
+.project-card:hover{transform:translateY(-5px);box-shadow:0 16px 40px rgba(0,0,0,.08)}
+.project-header{height:140px;display:flex;align-items:center;justify-content:center;background:var(--primary);color:#fff;font-size:3.2rem;border-radius:16px 16px 0 0}
+.info-item{display:flex;align-items:center;margin-bottom:18px}
+.info-icon{width:44px;height:44px;display:flex;align-items:center;justify-content:center;background:#eaf2ff;color:var(--primary);border-radius:10px;margin-right:14px;flex-shrink:0;font-size:1.2rem}
+.tech-badge{display:inline-block;padding:4px 10px;margin:3px 4px 3px 0;border-radius:6px;background:#eef4ff;color:var(--primary);font-weight:600;letter-spacing:.3px}
+.timeline-item{position:relative;border-left:3px solid var(--primary);padding:0 0 30px 24px}
+.timeline-item::before{content:"";position:absolute;width:14px;height:14px;background:var(--primary);border-radius:50%;left:-8px;top:6px}
+.timeline-date{color:var(--primary);font-weight:700;letter-spacing:.5px}
+.cta{padding:50px 20px;border-radius:20px;background:var(--dark);color:#fff}
+.contact-card i{font-size:2rem;color:var(--primary)}
+.contact-card a{color:var(--muted);text-decoration:none;word-break:break-word}
+.contact-card a:hover{color:var(--primary)}
+.navbar{background:rgba(7,17,31,.97);padding:10px 0}
+.navbar-brand span{color:var(--primary)}
+.nav-link{color:rgba(255,255,255,.8)!important;font-weight:500;margin-left:0;padding:8px 0}
+.nav-link:hover{color:#fff!important}
+.badge-custom{display:inline-block;padding:8px 14px;border-radius:50px;background:rgba(13,110,253,.12);border:1px solid rgba(13,110,253,.4);color:#6ea8fe;font-weight:600;margin-bottom:18px}
+.hero-buttons .btn{margin-bottom:10px;width:100%;max-width:240px}
+.social-icons{margin-top:20px}
+.social-icons a{color:#aebdcd;font-size:1.6rem;margin-right:18px;transition:.3s}
+.social-icons a:hover{color:var(--primary)}
+.section-label{color:var(--primary);font-weight:700;letter-spacing:2px;text-transform:uppercase;margin-bottom:8px}
+.section-subtitle{max-width:700px;margin:12px auto 0;color:var(--muted)}
+.bg-light{background:var(--light)}
+@media(min-width:768px){section{padding:80px 0}.hero{padding:100px 0 80px;min-height:100vh}.hero-buttons .btn{width:auto;margin-bottom:0}.profile-brand{min-height:400px;padding:0}.project-header{height:180px;font-size:4rem}.about-card,.skill-card,.contact-card,.project-card{padding:30px 28px}.cta{padding:70px 40px}.container{padding-left:24px;padding-right:24px}}
+@media(min-width:992px){.nav-link{margin-left:16px}.hero-buttons .btn{max-width:280px}.brand-text{flex-direction:row;gap:12px}.brand-text span:last-child{margin-top:0}}
+footer{background:#050d17;color:#aeb9c6;padding:24px 0}
+footer strong{color:#fff}
+@media(max-width:575.98px){footer .row{text-align:center}footer .text-md-end{text-align:center!important}}
+  </style>
 </head>
 <body>
-<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
     <div class="container">
-        <a class="navbar-brand" href="#home">Lukman Khamis<span>.</span></a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"><span class="navbar-toggler-icon"></span></button>
-        <div class="collapse navbar-collapse" id="navbarNav">
-            <ul class="navbar-nav ms-auto">
-                <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
-                <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
-                <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
-                <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
-                <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
-                <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
-            </ul>
-        </div>
+      <a class="navbar-brand" href="#home">Lukman Khamis<span>.</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
     </div>
-</nav>
-<section id="home" class="hero">
+  </nav>
+
+  <section id="home" class="hero">
     <div class="container">
-        <div class="row align-items-center">
-            <div class="col-lg-7">
-                <div class="badge-custom"><i class="bi bi-code-slash"></i> Software Development & Finance Data Analytics</div>
-                <h1>Technology, <span>Data</span> & Business.</h1>
-                <p class="hero-subtitle mt-4">I am <strong>Lukman Khamis Mussa</strong>, a Bachelor of Information Technology with Accounting (BIA) student at the <strong>State University of Zanzibar (SUZA)</strong> and a young software developer with a growing interest in <strong>Finance Data Analytics</strong> and technology-driven business solutions.</p>
-                <div class="hero-buttons mt-4">
-                    <a href="#projects" class="btn btn-primary me-2"><i class="bi bi-folder2-open"></i> View My Projects</a>
-                    <a href="#contact" class="btn btn-outline-light">Contact Me</a>
-                </div>
-                <div class="social-icons">
-                    <a href="https://github.com/lukman009-dev" target="_blank" title="GitHub"><i class="bi bi-github"></i></a>
-                    <a href="#" target="_blank" title="LinkedIn"><i class="bi bi-linkedin"></i></a>
-                    <a href="mailto:24bia009@gmail.com" title="Email"><i class="bi bi-envelope"></i></a>
-                </div>
-            </div>
-            <div class="col-lg-5">
-                <div class="profile-brand">
-                    <div class="initials">LK</div>
-                    <div class="brand-line"></div>
-                    <div class="brand-text"><span>SOFTWARE DEVELOPMENT</span><span>FINANCE DATA ANALYTICS</span></div>
-                </div>
-            </div>
+      <div class="row align-items-center">
+        <div class="col-lg-7">
+          <div class="badge-custom"><i class="bi bi-code-slash"></i> Software Development & Finance Data Analytics</div>
+          <h1>Technology, <span>Data</span> & Business.</h1>
+          <p class="hero-subtitle mt-3">I am <strong>Lukman Khamis Mussa</strong>, a Bachelor of Information Technology with Accounting (BIA) student at the <strong>State University of Zanzibar (SUZA)</strong> and a young software developer with a growing interest in <strong>Finance Data Analytics</strong> and technology-driven business solutions.</p>
+          <div class="hero-buttons mt-3 d-flex flex-wrap gap-2">
+            <a href="#projects" class="btn btn-primary"><i class="bi bi-folder2-open"></i> View My Projects</a>
+            <a href="#contact" class="btn btn-outline-light">Contact Me</a>
+          </div>
+          <div class="social-icons">
+            <a href="https://github.com/lukman009-dev" target="_blank" title="GitHub"><i class="bi bi-github"></i></a>
+            <a href="#" target="_blank" title="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="mailto:24bia009@gmail.com" title="Email"><i class="bi bi-envelope"></i></a>
+          </div>
         </div>
+        <div class="col-lg-5">
+          <div class="profile-brand">
+            <div class="initials">LK</div>
+            <div class="brand-line"></div>
+            <div class="brand-text"><span>SOFTWARE DEVELOPMENT</span><span>FINANCE DATA ANALYTICS</span></div>
+          </div>
+        </div>
+      </div>
     </div>
-</section>
-<section id="about" class="about-section">
+  </section>
+
+  <section id="about" class="about-section bg-light">
     <div class="container">
-        <div class="text-center mb-5">
-            <div class="section-label">About Me</div>
-            <h2 class="section-title">Technology Meets Business</h2>
-            <p class="section-subtitle">Combining information technology, accounting and data analysis to understand problems and develop practical digital solutions.</p>
+      <div class="text-center mb-4">
+        <div class="section-label">About Me</div>
+        <h2 class="section-title">Technology Meets Business</h2>
+        <p class="section-subtitle">Combining information technology, accounting and data analysis to understand problems and develop practical digital solutions.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-lg-7">
+          <div class="about-card">
+            <h3>Hello, I'm Lukman.</h3>
+            <p class="mt-3">I am a Bachelor of Information Technology with Accounting (BIA) student at the <strong>State University of Zanzibar (SUZA)</strong>, currently developing my professional skills as a young software developer.</p>
+            <p>My academic background allows me to explore both <strong>information technology</strong> and <strong>accounting and business</strong>. This combination has developed my interest in software development, databases, financial data, business intelligence and data-driven decision making.</p>
+            <p>I enjoy transforming ideas and real-world problems into practical digital solutions. My interests include web development, system design, database management, financial data analysis and emerging technologies.</p>
+            <p class="mb-0">As a young developer, my goal is to continuously improve my technical and analytical abilities, gain professional experience and contribute to meaningful technology projects.</p>
+          </div>
         </div>
-        <div class="row g-4">
-            <div class="col-lg-7">
-                <div class="about-card">
-                    <h3>Hello, I'm Lukman.</h3>
-                    <p class="mt-3">I am a Bachelor of Information Technology with Accounting (BIA) student at the <strong>State University of Zanzibar (SUZA)</strong>, currently developing my professional skills as a young software developer.</p>
-                    <p>My academic background allows me to explore both <strong>information technology</strong> and <strong>accounting and business</strong>. This combination has developed my interest in software development, databases, financial data, business intelligence and data-driven decision making.</p>
-                    <p>I enjoy transforming ideas and real-world problems into practical digital solutions. My interests include web development, system design, database management, financial data analysis and emerging technologies.</p>
-                    <p class="mb-0">As a young developer, my goal is to continuously improve my technical and analytical abilities, gain professional experience and contribute to meaningful technology projects.</p>
-                </div>
-            </div>
-            <div class="col-lg-5">
-                <div class="about-card">
-                    <h3>Professional Profile</h3>
-                    <div class="info-item mt-4"><div class="info-icon"><i class="bi bi-mortarboard"></i></div><div><strong>Degree</strong><div class="text-muted">Bachelor of IT with Accounting</div></div></div>
-                    <div class="info-item"><div class="info-icon"><i class="bi bi-building"></i></div><div><strong>Institution</strong><div class="text-muted">State University of Zanzibar</div></div></div>
-                    <div class="info-item"><div class="info-icon"><i class="bi bi-code-slash"></i></div><div><strong>Primary Interest</strong><div class="text-muted">Software Development</div></div></div>
-                    <div class="info-item"><div class="info-icon"><i class="bi bi-bar-chart"></i></div><div><strong>Growing Interest</strong><div class="text-muted">Finance Data Analytics</div></div></div>
-                    <div class="info-item mb-0"><div class="info-icon"><i class="bi bi-lightbulb"></i></div><div><strong>Professional Goal</strong><div class="text-muted">Build practical digital solutions</div></div></div>
-                </div>
-            </div>
+        <div class="col-lg-5">
+          <div class="about-card">
+            <h3>Professional Profile</h3>
+            <div class="info-item mt-3"><div class="info-icon"><i class="bi bi-mortarboard"></i></div><div><strong>Degree</strong><div class="text-muted">Bachelor of IT with Accounting</div></div></div>
+            <div class="info-item"><div class="info-icon"><i class="bi bi-building"></i></div><div><strong>Institution</strong><div class="text-muted">State University of Zanzibar</div></div></div>
+            <div class="info-item"><div class="info-icon"><i class="bi bi-code-slash"></i></div><div><strong>Primary Interest</strong><div class="text-muted">Software Development</div></div></div>
+            <div class="info-item"><div class="info-icon"><i class="bi bi-bar-chart"></i></div><div><strong>Growing Interest</strong><div class="text-muted">Finance Data Analytics</div></div></div>
+            <div class="info-item mb-0"><div class="info-icon"><i class="bi bi-lightbulb"></i></div><div><strong>Professional Goal</strong><div class="text-muted">Build practical digital solutions</div></div></div>
+          </div>
         </div>
+      </div>
     </div>
-</section>
-<section id="skills">
+  </section>
+
+  <section id="skills">
     <div class="container">
-        <div class="text-center mb-5">
-            <div class="section-label">Technical Skills</div>
-            <h2 class="section-title">My Skills & Interests</h2>
-            <p class="section-subtitle">A growing technical and analytical toolkit developed through university studies, practical projects and continuous learning.</p>
-        </div>
-        <div class="row g-4">
-            <div class="col-md-6 col-lg-4"><div class="skill-card"><div class="skill-icon"><i class="bi bi-window"></i></div><h5>Web Development</h5><p>Developing responsive and user-friendly web applications using frontend and backend technologies.</p><span class="tech-badge">HTML</span><span class="tech-badge">CSS</span><span class="tech-badge">JavaScript</span><span class="tech-badge">Bootstrap</span><span class="tech-badge">PHP</span></div></div>
-            <div class="col-md-6 col-lg-4"><div class="skill-card"><div class="skill-icon"><i class="bi bi-server"></i></div><h5>Backend Development</h5><p>Building server-side applications, APIs and application logic while connecting systems to databases.</p><span class="tech-badge">Python</span><span class="tech-badge">Django</span><span class="tech-badge">Java</span><span class="tech-badge">Spring Boot</span></div></div>
-            <div class="col-md-6 col-lg-4"><div class="skill-card"><div class="skill-icon"><i class="bi bi-database"></i></div><h5>Database Management</h5><p>Designing relational databases, managing structured information and writing SQL queries.</p><span class="tech-badge">MySQL</span><span class="tech-badge">MariaDB</span><span class="tech-badge">SQL</span></div></div>
-            <div class="col-md-6 col-lg-4"><div class="skill-card"><div class="skill-icon"><i class="bi bi-graph-up-arrow"></i></div><h5>Finance Data Analytics</h5><p>Developing an interest in analysing financial information and transforming data into useful insights for decision-making.</p><span class="tech-badge">Financial Data</span><span class="tech-badge">Data Analysis</span><span class="tech-badge">Accounting</span><span class="tech-badge">Business Analysis</span></div></div>
-            <div class="col-md-6 col-lg-4"><div class="skill-card"><div class="skill-icon"><i class="bi bi-phone"></i></div><h5>Mobile Development</h5><p>Exploring Android application development and modern interactive mobile interfaces.</p><span class="tech-badge">Kotlin</span><span class="tech-badge">Jetpack Compose</span><span class="tech-badge">Android Studio</span></div></div>
-            <div class="col-md-6 col-lg-4"><div class="skill-card"><div class="skill-icon"><i class="bi bi-diagram-3"></i></div><h5>Systems & Analysis</h5><p>Applying software engineering concepts to analyse, design and document information systems.</p><span class="tech-badge">SDLC</span><span class="tech-badge">System Design</span><span class="tech-badge">UML</span><span class="tech-badge">SRS</span></div></div>
-        </div>
+      <div class="text-center mb-4">
+        <div class="section-label">Technical Skills</div>
+        <h2 class="section-title">My Skills & Interests</h2>
+        <p class="section-subtitle">A growing technical and analytical toolkit developed through university studies, practical projects and continuous learning.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4"><div class="skill-card"><div class="skill-icon"><i class="bi bi-window"></i></div><h5>Web Development</h5><p>Developing responsive and user-friendly web applications using frontend and backend technologies.</p><span class="tech-badge">HTML</span><span class="tech-badge">CSS</span><span class="tech-badge">JavaScript</span><span class="tech-badge">Bootstrap</span><span class="tech-badge">PHP</span></div></div>
+        <div class="col-md-6 col-lg-4"><div class="skill-card"><div class="skill-icon"><i class="bi bi-server"></i></div><h5>Backend Development</h5><p>Building server-side applications, APIs and application logic while connecting systems to databases.</p><span class="tech-badge">Python</span><span class="tech-badge">Django</span><span class="tech-badge">Java</span><span class="tech-badge">Spring Boot</span></div></div>
+        <div class="col-md-6 col-lg-4"><div class="skill-card"><div class="skill-icon"><i class="bi bi-database"></i></div><h5>Database Management</h5><p>Designing relational databases, managing structured information and writing SQL queries.</p><span class="tech-badge">MySQL</span><span class="tech-badge">MariaDB</span><span class="tech-badge">SQL</span></div></div>
+        <div class="col-md-6 col-lg-4"><div class="skill-card"><div class="skill-icon"><i class="bi bi-graph-up-arrow"></i></div><h5>Finance Data Analytics</h5><p>Developing an interest in analysing financial information and transforming data into useful insights for decision-making.</p><span class="tech-badge">Financial Data</span><span class="tech-badge">Data Analysis</span><span class="tech-badge">Accounting</span><span class="tech-badge">Business Analysis</span></div></div>
+        <div class="col-md-6 col-lg-4"><div class="skill-card"><div class="skill-icon"><i class="bi bi-phone"></i></div><h5>Mobile Development</h5><p>Exploring Android application development and modern interactive mobile interfaces.</p><span class="tech-badge">Kotlin</span><span class="tech-badge">Jetpack Compose</span><span class="tech-badge">Android Studio</span></div></div>
+        <div class="col-md-6 col-lg-4"><div class="skill-card"><div class="skill-icon"><i class="bi bi-diagram-3"></i></div><h5>Systems & Analysis</h5><p>Applying software engineering concepts to analyse, design and document information systems.</p><span class="tech-badge">SDLC</span><span class="tech-badge">System Design</span><span class="tech-badge">UML</span><span class="tech-badge">SRS</span></div></div>
+      </div>
     </div>
-</section>
-<section id="projects" class="projects-section">
+  </section>
+
+  <section id="projects" class="projects-section bg-light">
     <div class="container">
-        <div class="text-center mb-5">
-            <div class="section-label">Projects</div>
-            <h2 class="section-title">Selected Projects</h2>
-            <p class="section-subtitle">Practical projects that demonstrate my interest in software development, business systems, location technology and digital solutions.</p>
-        </div>
-        <div class="row g-4">
-            <div class="col-md-6 col-lg-4"><div class="project-card"><div class="project-header"><i class="bi bi-geo-alt-fill"></i></div><div class="project-body"><h4>ZanPost GPS</h4><p>A location and addressing solution designed to support accurate identification, mapping and delivery of physical locations using GPS and structured addressing information.</p><span class="tech-badge">GPS</span><span class="tech-badge">Location Technology</span><span class="tech-badge">Web Development</span><span class="tech-badge">Database</span><div class="mt-3"><a href="#" class="btn btn-outline-primary btn-sm project-link"><i class="bi bi-github"></i> View Project</a></div></div></div></div>
-            <div class="col-md-6 col-lg-4"><div class="project-card"><div class="project-header"><i class="bi bi-book"></i></div><div class="project-body"><h4>e-SOBlib</h4><p>An online library platform designed to provide students with digital access to academic resources through a structured repository and subscription system.</p><span class="tech-badge">Django</span><span class="tech-badge">Python</span><span class="tech-badge">MySQL</span><span class="tech-badge">Bootstrap</span><div class="mt-3"><a href="#" class="btn btn-outline-primary btn-sm project-link"><i class="bi bi-github"></i> View Project</a></div></div></div></div>
-            <div class="col-md-6 col-lg-4"><div class="project-card"><div class="project-header"><i class="bi bi-shop"></i></div><div class="project-body"><h4>ZanFix Marketplace</h4><p>A Zanzibar-focused digital marketplace concept designed to connect customers with local products and services through an online platform.</p><span class="tech-badge">PHP</span><span class="tech-badge">MySQL</span><span class="tech-badge">Bootstrap</span><span class="tech-badge">JavaScript</span><div class="mt-3"><a href="#" class="btn btn-outline-primary btn-sm project-link"><i class="bi bi-github"></i> View Project</a></div></div></div></div>
-            <div class="col-md-6 col-lg-4"><div class="project-card"><div class="project-header"><i class="bi bi-calendar-check"></i></div><div class="project-body"><h4>Booking Management System</h4><p>A web-based system for managing bookings, customers and reservations while applying object-oriented programming and backend development principles.</p><span class="tech-badge">Java</span><span class="tech-badge">Spring Boot</span><span class="tech-badge">MySQL</span><span class="tech-badge">REST API</span><div class="mt-3"><a href="#" class="btn btn-outline-primary btn-sm project-link"><i class="bi bi-github"></i> View Project</a></div></div></div></div>
-        </div>
+      <div class="text-center mb-4">
+        <div class="section-label">Projects</div>
+        <h2 class="section-title">Selected Projects</h2>
+        <p class="section-subtitle">Practical projects that demonstrate my interest in software development, business systems, location technology and digital solutions.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4"><div class="project-card"><div class="project-header"><i class="bi bi-geo-alt-fill"></i></div><div class="project-body"><h4>ZanPost GPS</h4><p>A location and addressing solution designed to support accurate identification, mapping and delivery of physical locations using GPS and structured addressing information.</p><span class="tech-badge">GPS</span><span class="tech-badge">Location Technology</span><span class="tech-badge">Web Development</span><span class="tech-badge">Database</span><div class="mt-3"><a href="#" class="btn btn-outline-primary btn-sm project-link"><i class="bi bi-github"></i> View Project</a></div></div></div></div>
+        <div class="col-md-6 col-lg-4"><div class="project-card"><div class="project-header"><i class="bi bi-book"></i></div><div class="project-body"><h4>e-SOBlib</h4><p>An online library platform designed to provide students with digital access to academic resources through a structured repository and subscription system.</p><span class="tech-badge">Django</span><span class="tech-badge">Python</span><span class="tech-badge">MySQL</span><span class="tech-badge">Bootstrap</span><div class="mt-3"><a href="#" class="btn btn-outline-primary btn-sm project-link"><i class="bi bi-github"></i> View Project</a></div></div></div></div>
+        <div class="col-md-6 col-lg-4"><div class="project-card"><div class="project-header"><i class="bi bi-shop"></i></div><div class="project-body"><h4>ZanFix Marketplace</h4><p>A Zanzibar-focused digital marketplace concept designed to connect customers with local products and services through an online platform.</p><span class="tech-badge">PHP</span><span class="tech-badge">MySQL</span><span class="tech-badge">Bootstrap</span><span class="tech-badge">JavaScript</span><div class="mt-3"><a href="#" class="btn btn-outline-primary btn-sm project-link"><i class="bi bi-github"></i> View Project</a></div></div></div></div>
+        <div class="col-md-6 col-lg-4"><div class="project-card"><div class="project-header"><i class="bi bi-calendar-check"></i></div><div class="project-body"><h4>Booking Management System</h4><p>A web-based system for managing bookings, customers and reservations while applying object-oriented programming and backend development principles.</p><span class="tech-badge">Java</span><span class="tech-badge">Spring Boot</span><span class="tech-badge">MySQL</span><span class="tech-badge">REST API</span><div class="mt-3"><a href="#" class="btn btn-outline-primary btn-sm project-link"><i class="bi bi-github"></i> View Project</a></div></div></div></div>
+      </div>
     </div>
-</section>
-<section id="education">
+  </section>
+
+  <section id="education">
     <div class="container">
-        <div class="text-center mb-5"><div class="section-label">Education</div><h2 class="section-title">Academic Journey</h2></div>
-        <div class="timeline">
-            <div class="timeline-item"><div class="timeline-date">CURRENT</div><h4>Bachelor of Information Technology with Accounting (BIA)</h4><p class="mb-1"><strong>State University of Zanzibar (SUZA)</strong></p><p>Developing knowledge and practical skills in information technology, software development, databases, systems analysis, accounting, financial information and business processes.</p></div>
-            <div class="timeline-item"><div class="timeline-date">PROFESSIONAL DEVELOPMENT</div><h4>Practical Software Development</h4><p>Building practical experience through university projects, personal software projects, programming practice, version control and collaborative development.</p></div>
-        </div>
+      <div class="text-center mb-4"><div class="section-label">Education</div><h2 class="section-title">Academic Journey</h2></div>
+      <div class="timeline">
+        <div class="timeline-item"><div class="timeline-date">CURRENT</div><h4>Bachelor of Information Technology with Accounting (BIA)</h4><p class="mb-1"><strong>State University of Zanzibar (SUZA)</strong></p><p>Developing knowledge and practical skills in information technology, software development, databases, systems analysis, accounting, financial information and business processes.</p></div>
+        <div class="timeline-item"><div class="timeline-date">PROFESSIONAL DEVELOPMENT</div><h4>Practical Software Development</h4><p>Building practical experience through university projects, personal software projects, programming practice, version control and collaborative development.</p></div>
+      </div>
     </div>
-</section>
-<section>
+  </section>
+
+  <section>
     <div class="container">
-        <div class="cta text-center">
-            <div class="section-label">Let's Build Something</div>
-            <h2>Turning Ideas Into Digital Solutions</h2>
-            <p>I am interested in opportunities that allow me to learn, collaborate, develop software, analyse data and contribute to meaningful technology and business projects.</p>
-            <a href="#contact" class="btn btn-primary px-4 py-3"><i class="bi bi-chat-dots"></i> Get In Touch</a>
-        </div>
+      <div class="cta text-center">
+        <div class="section-label">Let's Build Something</div>
+        <h2>Turning Ideas Into Digital Solutions</h2>
+        <p>I am interested in opportunities that allow me to learn, collaborate, develop software, analyse data and contribute to meaningful technology and business projects.</p>
+        <a href="#contact" class="btn btn-primary px-4 py-3"><i class="bi bi-chat-dots"></i> Get In Touch</a>
+      </div>
     </div>
-</section>
-<section id="contact" class="bg-light">
+  </section>
+
+  <section id="contact" class="bg-light">
     <div class="container">
-        <div class="text-center mb-5">
-            <div class="section-label">Contact</div>
-            <h2 class="section-title">Let's Connect</h2>
-            <p class="section-subtitle">I am open to professional opportunities, collaboration, internships, software projects and technology discussions.</p>
-        </div>
-        <div class="row g-4 justify-content-center">
-            <div class="col-md-4"><div class="contact-card text-center"><i class="bi bi-envelope"></i><h5>Email</h5><p><a href="mailto:24bia009@gmail.com">24bia009@gmail.com</a></p></div></div>
-            <div class="col-md-4"><div class="contact-card text-center"><i class="bi bi-github"></i><h5>GitHub</h5><p><a href="https://github.com/lukman009-dev" target="_blank">github.com/lukman009-dev</a></p></div></div>
-            <div class="col-md-4"><div class="contact-card text-center"><i class="bi bi-linkedin"></i><h5>LinkedIn</h5><p><a href="#" target="_blank">linkedin.com/in/</a></p></div></div>
-        </div>
+      <div class="text-center mb-4">
+        <div class="section-label">Contact</div>
+        <h2 class="section-title">Let's Connect</h2>
+        <p class="section-subtitle">I am open to professional opportunities, collaboration, internships, software projects and technology discussions.</p>
+      </div>
+      <div class="row g-4 justify-content-center">
+        <div class="col-md-4"><div class="contact-card text-center"><i class="bi bi-envelope"></i><h5>Email</h5><p><a href="mailto:24bia009@gmail.com">24bia009@gmail.com</a></p></div></div>
+        <div class="col-md-4"><div class="contact-card text-center"><i class="bi bi-github"></i><h5>GitHub</h5><p><a href="https://github.com/lukman009-dev" target="_blank">github.com/lukman009-dev</a></p></div></div>
+        <div class="col-md-4"><div class="contact-card text-center"><i class="bi bi-linkedin"></i><h5>LinkedIn</h5><p><a href="#" target="_blank">linkedin.com/in/</a></p></div></div>
+      </div>
     </div>
-</section>
-<footer>
+  </section>
+
+  <footer>
     <div class="container">
-        <div class="row align-items-center">
-            <div class="col-md-6"><strong>Lukman Khamis Mussa</strong><div class="small mt-1">Bachelor of IT with Accounting | SUZA</div></div>
-            <div class="col-md-6 text-md-end mt-3 mt-md-0"><div class="small">© 2026 Lukman Khamis Mussa. All Rights Reserved.</div></div>
-        </div>
+      <div class="row align-items-center">
+        <div class="col-md-6"><strong>Lukman Khamis Mussa</strong><div class="small mt-1">Bachelor of IT with Accounting | SUZA</div></div>
+        <div class="col-md-6 text-md-end mt-3 mt-md-0"><div class="small">© 2026 Lukman Khamis Mussa. All Rights Reserved.</div></div>
+      </div>
     </div>
-</footer>
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
